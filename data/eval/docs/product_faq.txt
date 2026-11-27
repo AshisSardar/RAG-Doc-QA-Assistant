@@ -1,0 +1,16 @@
+Acme Cloud Storage - Product FAQ
+
+What storage plans are available?
+Acme Cloud Storage offers three plans: Basic with 100 GB for 5 USD per month, Pro with 2 TB for 15 USD per month, and Business with unlimited storage for 25 USD per user per month.
+
+How long are deleted files kept?
+Deleted files stay in the trash for 30 days on the Basic plan and 180 days on the Pro and Business plans. After that they are permanently removed.
+
+Is my data encrypted?
+Yes. Files are encrypted at rest with AES-256 and in transit with TLS 1.3.
+
+What is the maximum file size?
+The maximum size for a single uploaded file is 50 GB on all plans.
+
+Which platforms are supported?
+Desktop apps are available for Windows, macOS and Linux. Mobile apps are available for iOS and Android.
